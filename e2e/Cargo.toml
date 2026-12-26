@@ -1,0 +1,44 @@
+# Tests of the plugin with OGM's core and its built-in actions, which are in the main repository.
+# They are a workspace of their own, so that the plugin does not need that repository to be built.
+# From the root of the repository:
+#
+#   cargo test --manifest-path e2e/Cargo.toml
+[workspace]
+
+[package]
+name = "ogm-plugin-streamdeck-e2e"
+description = "Tests of the Stream Deck plugin with the core of OpenGearManager"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+authors = ["OpenGearManager contributors"]
+repository = "https://github.com/OpenGearManager/ogm-plugin-streamdeck"
+publish = false
+
+[dev-dependencies]
+ogm-core = { git = "https://github.com/OpenGearManager/OpenGearManager", tag = "v0.1.0", version = "0.1.0" }
+ogm-hid = { git = "https://github.com/OpenGearManager/ogm-sdk", tag = "v0.1.0", version = "0.1.0" }
+ogm-platform = { git = "https://github.com/OpenGearManager/OpenGearManager", tag = "v0.1.0", version = "0.1.0" }
+ogm-plugin-actions = { git = "https://github.com/OpenGearManager/OpenGearManager", tag = "v0.1.0", version = "0.1.0" }
+ogm-plugin-api = { git = "https://github.com/OpenGearManager/ogm-sdk", tag = "v0.1.0", version = "0.1.0" }
+ogm-plugin-dummy = { git = "https://github.com/OpenGearManager/ogm-sdk", tag = "v0.1.0", version = "0.1.0" }
+ogm-plugin-host = { git = "https://github.com/OpenGearManager/ogm-sdk", tag = "v0.1.0", version = "0.1.0" }
+ogm-plugin-sdk = { git = "https://github.com/OpenGearManager/ogm-sdk", tag = "v0.1.0", version = "0.1.0", features = ["screen"] }
+ogm-plugin-streamdeck = { path = ".." }
+ogm-protocol = { git = "https://github.com/OpenGearManager/ogm-sdk", tag = "v0.1.0", version = "0.1.0" }
+serde_json = "1"
+tokio = { version = "1", default-features = false, features = ["rt-multi-thread", "macros", "time"] }
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+# Keep debug builds small: line tables for our code, nothing for dependencies.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false

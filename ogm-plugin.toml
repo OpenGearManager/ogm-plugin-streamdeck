@@ -1,0 +1,10 @@
+# What this plugin is and what its releases contain. Format: docs/RELEASES.md of ogm-sdk.
+# tests/release.rs compares it with the plugin's own manifest.
+id = "streamdeck"
+name = "Elgato Stream Deck"
+description = "Stream Decks (Classic, MK.2, XL, Mini, Neo, +, + XL, Pedal, Modules): key images, dials, touch strip, brightness"
+usb_ids = ["0fd9"]
+platforms = ["linux-x86_64", "windows-x86_64"]
+
+[build]
+e2e = "e2e/Cargo.toml"

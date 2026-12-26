@@ -1,0 +1,4 @@
+/target
+# The main repository is at a tag, whose own lock file has what was tested there; a lock file here
+# would have to be renewed after every release of it.
+/Cargo.lock
