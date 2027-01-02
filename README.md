@@ -8,7 +8,7 @@ for actions, with animated pictures; brightness. Not tried on hardware yet. Prot
 
 ## Install
 
-The Linux packages of OGM have this plugin. Otherwise copy the library of a
+Install it in OGM: "Get plugins" in the app, or `ogm plugin install streamdeck`. By hand, copy the library of a
 [release](https://github.com/OpenGearManager/ogm-plugin-streamdeck/releases) into OGM's plugin folder
 (`~/.local/share/ogm/plugins`, on Windows `%APPDATA%\ogm\data\plugins`) and restart the daemon. `ogm plugins` lists
 what was loaded.

@@ -416,8 +416,8 @@ dependencies = [
 
 [[package]]
 name = "ogm-capabilities"
-version = "0.1.0"
-source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.0#cf8981ad262484077f04cea6e46bd8fa2b7d656f"
+version = "0.1.1"
+source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.1#45e79269f59204a8e397970e6d5581270dc7fa42"
 dependencies = [
  "ogm-schema",
  "serde",
@@ -426,16 +426,16 @@ dependencies = [
 
 [[package]]
 name = "ogm-hid"
-version = "0.1.0"
-source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.0#cf8981ad262484077f04cea6e46bd8fa2b7d656f"
+version = "0.1.1"
+source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.1#45e79269f59204a8e397970e6d5581270dc7fa42"
 dependencies = [
  "hidapi",
 ]
 
 [[package]]
 name = "ogm-plugin-api"
-version = "0.1.0"
-source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.0#cf8981ad262484077f04cea6e46bd8fa2b7d656f"
+version = "0.1.1"
+source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.1#45e79269f59204a8e397970e6d5581270dc7fa42"
 dependencies = [
  "async-trait",
  "ogm-schema",
@@ -446,8 +446,8 @@ dependencies = [
 
 [[package]]
 name = "ogm-plugin-host"
-version = "0.1.0"
-source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.0#cf8981ad262484077f04cea6e46bd8fa2b7d656f"
+version = "0.1.1"
+source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.1#45e79269f59204a8e397970e6d5581270dc7fa42"
 dependencies = [
  "ogm-capabilities",
  "ogm-plugin-api",
@@ -458,8 +458,8 @@ dependencies = [
 
 [[package]]
 name = "ogm-plugin-release"
-version = "0.1.0"
-source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.0#cf8981ad262484077f04cea6e46bd8fa2b7d656f"
+version = "0.1.1"
+source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.1#45e79269f59204a8e397970e6d5581270dc7fa42"
 dependencies = [
  "libloading",
  "ogm-plugin-api",
@@ -472,8 +472,8 @@ dependencies = [
 
 [[package]]
 name = "ogm-plugin-sdk"
-version = "0.1.0"
-source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.0#cf8981ad262484077f04cea6e46bd8fa2b7d656f"
+version = "0.1.1"
+source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.1#45e79269f59204a8e397970e6d5581270dc7fa42"
 dependencies = [
  "base64",
  "image",
@@ -488,7 +488,7 @@ dependencies = [
 
 [[package]]
 name = "ogm-plugin-streamdeck"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "base64",
  "ogm-capabilities",
@@ -504,8 +504,8 @@ dependencies = [
 
 [[package]]
 name = "ogm-protocol"
-version = "0.1.0"
-source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.0#cf8981ad262484077f04cea6e46bd8fa2b7d656f"
+version = "0.1.1"
+source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.1#45e79269f59204a8e397970e6d5581270dc7fa42"
 dependencies = [
  "async-trait",
  "futures-util",
@@ -521,8 +521,8 @@ dependencies = [
 
 [[package]]
 name = "ogm-schema"
-version = "0.1.0"
-source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.0#cf8981ad262484077f04cea6e46bd8fa2b7d656f"
+version = "0.1.1"
+source = "git+https://github.com/OpenGearManager/ogm-sdk?tag=v0.1.1#45e79269f59204a8e397970e6d5581270dc7fa42"
 dependencies = [
  "regex",
  "serde",

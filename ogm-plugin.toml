@@ -4,7 +4,7 @@ id = "streamdeck"
 name = "Elgato Stream Deck"
 description = "Stream Decks (Classic, MK.2, XL, Mini, Neo, +, + XL, Pedal, Modules): key images, dials, touch strip, brightness"
 usb_ids = ["0fd9"]
-platforms = ["linux-x86_64", "windows-x86_64"]
+platforms = ["linux-x86_64", "linux-aarch64", "windows-x86_64", "windows-aarch64"]
 
 [build]
 e2e = "e2e/Cargo.toml"
